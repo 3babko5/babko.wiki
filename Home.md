@@ -3,15 +3,6 @@
 
 # Coding Convention
 
-## 목차
-1. [명명법 (Naming Convention)](#명명법-naming-convention)  
-2. [ERD & 데이터베이스 명명법](#erd--데이터베이스-명명법)  
-3. [API 명세서 작성시 URI 명명법](#api-명세서-작성시-uri-명명법)  
-4. [주석 컨벤션](#주석-컨벤션)  
-5. [Git & GitHub 컨벤션](#git--github-컨벤션)  
-6. [커밋 메시지 컨벤션](#-커밋-메시지-컨벤션)  
-
-
 <br>
 
 ## **1. 명명법 (Naming Convention)**
