@@ -1,0 +1,1 @@
+https://cdn.discordapp.com/attachments/1349308660664238090/1349316742605701193/babko_ERD.png?ex=67d2a8a4&is=67d15724&hm=0e08d40f9decdab48de7dd83bc9459022df0bdca391a3cef083469ae776f94af&
