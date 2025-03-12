@@ -1,1 +1,1 @@
-https://www.notion.so/1b2cc345b1b181bfb368dadd7c501bec?pvs=25
+[테이블 명세서.pdf](https://github.com/user-attachments/files/19208537/default.pdf)
