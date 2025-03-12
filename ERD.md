@@ -1,1 +1,1 @@
-![20250312_194432 (1)](https://github.com/user-attachments/assets/a3d261e1-eb7c-4c39-850f-956dfbc705a4)
+![babko ERD](https://github.com/user-attachments/assets/6289702f-640e-4ed4-b6f9-6c28d7716ef8)
