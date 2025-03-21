@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/d4198e5f-fad4-4873-88a5-481ecc68bebe)
+![image](https://github.com/user-attachments/assets/06f89d43-2a05-4857-a561-d0b6655e7527)
 
 - **3/25(발표 전날)까지 구현해야 할 핵심 API 목록**
     - 도원
@@ -11,19 +11,21 @@
             - (업체id로 허브id 조회)
         
     - 현지
+        - 유저 사용자 정보 저장
+        - 유저 사용자 정보 조회
         - auth - 회원가입 로그인 JWT Client 토큰재발급
         - Gateway - JWT 검증
         - Aop - 공통 모듈에 롤 체크
         
     - 예지
-        - **업체**
-            - 생성, 조회
-            - 업체 ID 로 허브 ID 조회 Client 요청
-            - 업체 ID 로 사용자 - 업체 관리자 ID 조회 Client 요청
-        - **상품**
-            - 생성, 조회
-            - 상품 ID 로 공급업체 ID Client 요청
-            - **재고** 입출고, 조회
+    - **업체**
+        - ~~생성, 조회~~
+        - 업체 ID 로 허브 ID 조회 Client 요청
+        - 업체 ID 로 사용자 - 업체 관리자 ID 조회 Client 요청
+    - **상품**
+        - ~~생성,~~ 조회
+        - 상품 ID 로 공급업체 ID Client 요청
+        - **재고** 입출고, 조회
         
     - 중건
         - ~~허브 조회~~
