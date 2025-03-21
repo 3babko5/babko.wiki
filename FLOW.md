@@ -2,6 +2,7 @@
 
 ![도메인 다이어그램-전체 flow](https://github.com/user-attachments/assets/efc623d5-4aa0-429a-a908-1ea0eaea6100)
 
+- 핵심도메인 변경
 ![image](https://github.com/user-attachments/assets/0b501f97-2a3a-4d46-966a-f148535f2fae)
 
 
