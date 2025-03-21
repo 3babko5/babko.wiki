@@ -2,6 +2,9 @@
 
 ![도메인 다이어그램-전체 flow](https://github.com/user-attachments/assets/efc623d5-4aa0-429a-a908-1ea0eaea6100)
 
+![image](https://github.com/user-attachments/assets/5570232b-5bd4-4adc-92f7-0c18dfe6bfbf)
+
+
 ![image](https://github.com/user-attachments/assets/c33cdb9d-5a3b-4924-be72-1e515c394c93)
 ![image](https://github.com/user-attachments/assets/028c842c-cd05-4041-be49-ce377940b219)
 ![image](https://github.com/user-attachments/assets/af160557-26e8-4787-91a8-b7da7bc8793d)
