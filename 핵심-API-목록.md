@@ -1,3 +1,5 @@
+![image](https://github.com/user-attachments/assets/d4198e5f-fad4-4873-88a5-481ecc68bebe)
+
 - **3/25(발표 전날)까지 구현해야 할 핵심 API 목록**
     - 도원
         - ~~주문-주문아이템 생성, 조회~~, 취소
