@@ -1,3 +1,6 @@
+#### 시스템 아키텍처
+![시스템 아키텍처](https://github.com/user-attachments/assets/7a4076f0-3e62-408c-a9cf-8f4330aa5924)
+
 
 #### 1차 구현 목표
 ![초안](https://github.com/user-attachments/assets/4e61b89e-24a5-4ff5-8ccb-42c874cba794)
