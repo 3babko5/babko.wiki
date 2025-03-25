@@ -1,16 +1,8 @@
 #### 시스템 아키텍처
 ![시스템 아키텍처](https://github.com/user-attachments/assets/7a4076f0-3e62-408c-a9cf-8f4330aa5924)
 
-
-#### 1차 구현 목표
-![초안](https://github.com/user-attachments/assets/4e61b89e-24a5-4ff5-8ccb-42c874cba794)
-
-<br><br>
-
-#### 리팩토링 진행
-![서비스 아키텍처](https://github.com/user-attachments/assets/976ae241-4341-49d7-9ee4-fcd1d19636d9)
-
 <br><br><br>
+
 
 ## 서비스 아키텍처 개요
 
@@ -60,6 +52,16 @@
 | **ai**       | `8085` | AI 예측 기능 (추후 예정) |
 | **slack**    | `8083` | Slack 메시지 전송 모듈 (추후 예정) |
 | **common**   | `8089` | 공통 모듈 (예외 처리 등) |
+
+<br><br><br>
+
+#### 1차 구현 목표
+![초안](https://github.com/user-attachments/assets/4e61b89e-24a5-4ff5-8ccb-42c874cba794)
+
+<br><br><br>
+
+#### 리팩토링 진행
+![서비스 아키텍처](https://github.com/user-attachments/assets/976ae241-4341-49d7-9ee4-fcd1d19636d9)
 
 <br><br><br>
 
