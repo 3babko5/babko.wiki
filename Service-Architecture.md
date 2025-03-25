@@ -1,10 +1,6 @@
-#### 시스템 아키텍처
-![시스템 아키텍처](https://github.com/user-attachments/assets/7a4076f0-3e62-408c-a9cf-8f4330aa5924)
-
-<br><br><br>
-
 
 ## 서비스 아키텍처 개요
+![시스템 아키텍처](https://github.com/user-attachments/assets/7a4076f0-3e62-408c-a9cf-8f4330aa5924)
 
 ### 목적
 
